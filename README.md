@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Aura - AI-Powered Holistic Health Companion
 
 Aura is a next-generation health and wellness application that makes MyFitnessPal look like a simple calculator. It's an intelligent, proactive health companion that adapts to your unique biology, lifestyle, and goals.
@@ -268,3 +269,7 @@ For support, email support@aura.health or join our Discord community.
 ---
 
 **Aura** - Making optimal health effortless through AI companionship. 🧠💚
+=======
+# Aura
+Aura represents a paradigm shift from reactive health tracking to proactive health companionship. 
+>>>>>>> 5b8a61da8e2abdcd9ed7403a2eff6bed5d47183b
